@@ -23,7 +23,9 @@
 <link rel="icon" href="icon-192.png">
 <link rel="apple-touch-icon" href="icon-192.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Zen+Maru+Gothic:wght@500;700;900&display=swap">
+<!-- 文字の CSS は描画を止めない（media=print で読み、読めたら all）。止めると初回表示が約1.4秒遅れ、Lighthouse の performance が 44〜45 点で落ちていた（2026-12-25） -->
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Zen+Maru+Gothic:wght@500;700;900&display=swap" media="print" onload="this.media='all'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Zen+Maru+Gothic:wght@500;700;900&display=swap"></noscript>
 <style>
 /* 夜明けの机：生成りの紙に紺の字。正しい答えには「正解」の判 */
 :root{
